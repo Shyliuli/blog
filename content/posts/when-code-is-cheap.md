@@ -644,7 +644,7 @@ ABI 规范也是白纸黑字的知识。
 
 去 Linux 里面历练一下啊！
 
-而假如我恰好拥有一个规模庞大、技术方向完全符合自己胃口、其他开发者恰好都是 Agent 的[软件项目](https://github.com/Shyliuli/uni_legacy)……
+而假如我恰好拥有一个规模庞大、技术方向完全符合自己胃口、其他开发者恰好都是 Agent 的[软件项目](https://github.com/Shyliuli/neo_uni)……
 
 为什么我不直接去做它的子系统维护者呢？
 
